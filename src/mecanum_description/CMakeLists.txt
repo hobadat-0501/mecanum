@@ -4,7 +4,7 @@ project(mecanum_description)
 find_package(ament_cmake REQUIRED)
 
 # Install URDF and launch files
-install(DIRECTORY launch urdf rviz
+install(DIRECTORY launch urdf rviz worlds
   DESTINATION share/${PROJECT_NAME}
 )
 

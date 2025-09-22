@@ -11,6 +11,7 @@
 
   <depend>ament_cmake</depend>
   <depend>rclcpp</depend>
+  <depend>rclpy</depend>
   <depend>std_msgs</depend>
   <depend>geometry_msgs</depend>
   <depend>sensor_msgs</depend>
@@ -21,6 +22,7 @@
   <!-- Robot packages -->
   <exec_depend>mecanum_description</exec_depend>
   <exec_depend>mecanum_kinematics</exec_depend>
+  <exec_depend>mecanum_dynamics</exec_depend>
   <exec_depend>mecanum_msgs</exec_depend>
   <exec_depend>mecanum_teleop</exec_depend>
 
@@ -30,6 +32,16 @@
   <exec_depend>controller_manager</exec_depend>
   <exec_depend>ros2_control</exec_depend>
   <exec_depend>ros2_controllers</exec_depend>
+  
+  <!-- Gazebo -->
+  <exec_depend>gazebo_ros</exec_depend>
+  <exec_depend>gazebo_ros_pkgs</exec_depend>
+  
+  <!-- Visualization -->
+  <exec_depend>rviz2</exec_depend>
+  
+  <!-- Teleop -->
+  <exec_depend>teleop_twist_keyboard</exec_depend>
 
   <test_depend>ament_lint_auto</test_depend>
   <test_depend>ament_lint_common</test_depend>
